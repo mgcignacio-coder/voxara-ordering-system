@@ -17,3 +17,7 @@ Students, Teachers, Staffs, Parents
 - jose
 - gene
 - mat 
+## Team
+- jose
+- gene
+- mat
